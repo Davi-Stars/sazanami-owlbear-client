@@ -1,14 +1,14 @@
 {
   "name": "Sazanami · Jogadores",
-  "version": "1.8.1",
+  "version": "1.8.2",
   "manifest_version": 1,
-  "description": "Inventário, leitura, travessias e voz por distância.",
+  "description": "Inventário, leitura, travessias, grupo da turma e voz por distância.",
   "action": {
     "title": "Livros e mochila",
     "icon": "https://davi-stars.github.io/sazanami-owlbear-client/selo.svg",
-    "popover": "https://davi-stars.github.io/sazanami-owlbear-client/index.html?v=181",
+    "popover": "https://davi-stars.github.io/sazanami-owlbear-client/index.html?v=182",
     "width": 400,
     "height": 560
   },
-  "background_url": "https://davi-stars.github.io/sazanami-owlbear-client/fundo.html?v=181"
+  "background_url": "https://davi-stars.github.io/sazanami-owlbear-client/fundo.html?v=182"
 }
