@@ -1,6 +1,6 @@
 {
   "name": "Sazanami · Jogadores",
-  "version": "1.7.0",
+  "version": "1.7.1",
   "manifest_version": 1,
   "description": "Inventário, leitura e jogos da mesa.",
   "action": {
